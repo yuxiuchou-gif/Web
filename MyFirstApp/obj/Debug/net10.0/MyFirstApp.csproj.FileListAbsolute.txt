@@ -1,0 +1,15 @@
+/workspaces/Web/MyFirstApp/bin/Debug/net10.0/MyFirstApp
+/workspaces/Web/MyFirstApp/bin/Debug/net10.0/MyFirstApp.deps.json
+/workspaces/Web/MyFirstApp/bin/Debug/net10.0/MyFirstApp.runtimeconfig.json
+/workspaces/Web/MyFirstApp/bin/Debug/net10.0/MyFirstApp.dll
+/workspaces/Web/MyFirstApp/bin/Debug/net10.0/MyFirstApp.pdb
+/workspaces/Web/MyFirstApp/obj/Debug/net10.0/MyFirstApp.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Web/MyFirstApp/obj/Debug/net10.0/MyFirstApp.AssemblyInfoInputs.cache
+/workspaces/Web/MyFirstApp/obj/Debug/net10.0/MyFirstApp.AssemblyInfo.cs
+/workspaces/Web/MyFirstApp/obj/Debug/net10.0/MyFirstApp.csproj.CoreCompileInputs.cache
+/workspaces/Web/MyFirstApp/obj/Debug/net10.0/MyFirstApp.sourcelink.json
+/workspaces/Web/MyFirstApp/obj/Debug/net10.0/MyFirstApp.dll
+/workspaces/Web/MyFirstApp/obj/Debug/net10.0/refint/MyFirstApp.dll
+/workspaces/Web/MyFirstApp/obj/Debug/net10.0/MyFirstApp.pdb
+/workspaces/Web/MyFirstApp/obj/Debug/net10.0/MyFirstApp.genruntimeconfig.cache
+/workspaces/Web/MyFirstApp/obj/Debug/net10.0/ref/MyFirstApp.dll
